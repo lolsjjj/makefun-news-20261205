@@ -34,3 +34,9 @@ is a standard-library-only program that copies the bundled
 ## License
 
 MIT — see `LICENSE`.
+
+[![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+
+[![rank](https://make.fun/badge/news-image-20261205/lolsjjj/makefun-news-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
+
+[![reward](https://make.fun/badge/news-image-20261205/lolsjjj/makefun-news-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
