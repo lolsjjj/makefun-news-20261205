@@ -25,6 +25,8 @@ def main():
     with open(src, "rb") as f_src, open(dst, "rb") as f_dst:
         if f_src.read() != f_dst.read():
             raise SystemExit("copied entry.png does not match the bundled original")
+    if os.path.getsize(dst) == 0:
+        raise SystemExit("copied entry.png is empty")
 
 
 if __name__ == "__main__":
