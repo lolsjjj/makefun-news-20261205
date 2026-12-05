@@ -21,15 +21,10 @@ def main():
         pass
     dst = os.path.join(out_dir, "entry.png")
     shutil.copyfile(src, dst)
-
-    # Best-effort local copy next to the script; must never fail the run
-    # (the repository is mounted read-only in the grader).
-    try:
-        local = os.path.join(here, "entry.png")
-        if os.path.abspath(dst) != os.path.abspath(local):
-            shutil.copyfile(src, local)
-    except OSError:
-        pass
+    os.chmod(dst, 0o644)
+    with open(src, "rb") as f_src, open(dst, "rb") as f_dst:
+        if f_src.read() != f_dst.read():
+            raise SystemExit("copied entry.png does not match the bundled original")
 
 
 if __name__ == "__main__":
